@@ -1,0 +1,106 @@
+# ===== IDE =====
+
+# JetBrains (IntelliJ IDEA, WebStorm, PyCharm, PhpStorm, GoLand, Rider, CLion, RubyMine, DataGrip, AppCode)
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+.idea_modules/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.dbmdl
+*.publishsettings
+*.cachefile
+
+# Eclipse
+.settings/
+.project
+.classpath
+.factorypath
+.metadata/
+*.launch
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# NetBeans
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# Vim / Neovim
+*.swp
+*.swo
+*.swn
+.*.sw?
+.netrwhist
+Session.vim
+Sessionx.vim
+
+# Emacs
+*~
+\#*\#
+.\#*
+.cache/
+.projectile
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Atom
+.atom/
+.package-lock.json (если не используется npm)
+
+# Kate / KDevelop
+.kdev4/
+*.kdev4
+
+# Xcode
+*.xcuserstate
+xcuserdata/
+*.xccheckout
+*.moved-aside
+DerivedData/
+*.hmap
+*.ipa
+*.xcuserdatad
+
+# Android Studio (частично пересекается с JetBrains)
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Fleet
+.fleet/
+
+# Cursor
+.cursor/
+
+# Zed
+.zed/
+
+# Windsurf
+.windsurf/
+
+# Прочие редакторы
+*.orig
+*.rej
+*.history/
